@@ -2,13 +2,13 @@
     margin: 5px
 }
 nav{
-    background-color: #AEC79C;
+    background-color: #d1e7c0;
 }
 .container-fluid{
-    background-color: #EAF4E4;
+    background-color: #ecf0e9;
 }
 .green{
-    background-color: #AEC79C;
+    background-color: #d1e7c0;
 }
 .row{
     padding: 20px;
@@ -31,4 +31,7 @@ img {
     border-style: double;
     border-color: #AEC79C;
     border-width: 5px;
+}
+p{
+    font-size: 20px;
 }

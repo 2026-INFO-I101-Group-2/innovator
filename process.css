@@ -2,13 +2,13 @@
     margin: 5px
 }
 nav{
-    background-color: #AEC79C;
+    background-color: #d1e7c0;
 }
 .container-fluid{
-    background-color: #EAF4E4;
+    background-color: #ecf0e9;
 }
 .green, .charter, .wireframe, .dataviz{
-    background-color: #AEC79C;
+    background-color: #d1e7c0;
 }
 .green img, .charter img, .wireframe img, .dataviz img{
      border-style: double;
@@ -34,6 +34,9 @@ img {
     justify-content: center;
     align-items: center;
     border-style: double;
-    border-color: #AEC79C;
+    border-color: #d1e7c0;
     border-width: 5px;
+}
+p {
+    font-size: 20px;
 }
