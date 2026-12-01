@@ -1,14 +1,14 @@
 nav{
-    background-color: #AEC79C;
+    background-color: #d1e7c0;
 }
 .container-fluid{
-    background-color: #EAF4E4;
+    background-color: #ecf0e9;
 }
 .odd {
-    background-color: #EAF4E4;
+    background-color: #ecf0e9;
 }
 .even{
-    background-color: #AEC79C;
+    background-color: #d1e7c0;
 }
 .odd, .even {
     padding: 25px;
@@ -20,16 +20,16 @@ nav{
 .lynn img{
     width: 50%;
      border-style: double;
-    border-color: #EAF4E4;
+    border-color: #ecf0e9;
     border-width: 5px;
 }
 .wire img{
     border-style: double;
-    border-color: #AEC79C;
+    border-color: #d1e7c0;
     border-width: 5px;
 }
 .team img{
      border-style: double;
-    border-color: #EAF4E4;
+    border-color: #ecf0e9;
     border-width: 5px;
 }
