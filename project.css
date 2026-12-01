@@ -2,7 +2,7 @@ nav {
     display: flex;
     justify-content: space-between;
     border-bottom-style: solid;
-    border-color: #86d984;
+    border-color: rgb(123, 196, 122);
     border-width: 3px;
     margin-bottom: 20px;
 }
@@ -28,10 +28,10 @@ nav li a {
 }
 
 nav li a.active {
-    background-color: #428541;
+    background-color: #6ead6d;
 }
 
 nav li button.hover {
-    background-color: #0E8524;
+    background-color: #79bd77;
     color: white;
 }
