@@ -21,7 +21,7 @@ nav{
 }
 .green img{
     border-style: double;
-    border-color: #EAF4E4;
+    border-color: #ecf0e9;
     border-width: 5px;
 }
 img {
@@ -29,7 +29,7 @@ img {
     justify-content: center;
     align-items: center;
     border-style: double;
-    border-color: #AEC79C;
+    border-color: #d1e7c0;
     border-width: 5px;
 }
 p{
